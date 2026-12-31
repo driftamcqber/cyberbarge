@@ -56,3 +56,42 @@ void string_compression_count_pairs() {
     int new_length = static_cast<int>(compressed.size());
     (void)new_length;
 }
+
+void build_heap_bottom_up() {
+    std::vector<int> data = {9, 4, 7, 1, 8, 2, 6, 3, 5};
+    int n = static_cast<int>(data.size());
+    int swaps = 0;
+    for (int start = n / 2 - 1; start >= 0; --start) {
+        int root = start;
+        while (2 * root + 1 < n) {
+            int child = 2 * root + 1;
+            if (child + 1 < n && data[child + 1] > data[child]) child++;
+            if (data[root] >= data[child]) break;
+            std::swap(data[root], data[child]);
+            swaps++;
+            root = child;
+        }
+    }
+    bool valid = true;
+    for (int i = 1; i < n; ++i) if (data[(i - 1) / 2] < data[i]) valid = false;
+    int result = valid ? swaps : -1;
+    (void)result;
+}
+
+void convex_hull_twice_area() {
+    long long hx[4] = {0, 6, 6, 0};
+    long long hy[4] = {0, 0, 5, 5};
+    long long twice = 0;
+    for (int i = 0; i < 4; ++i) {
+        int j = (i + 1) % 4;
+        twice += hx[i] * hy[j] - hx[j] * hy[i];
+    }
+    long long interior_samples = 0;
+    for (long long x = 1; x < 6; ++x) {
+        for (long long y = 1; y < 5; ++y) {
+            ++interior_samples;
+        }
+    }
+    long long result = (twice < 0 ? -twice : twice) + interior_samples;
+    (void)result;
+}

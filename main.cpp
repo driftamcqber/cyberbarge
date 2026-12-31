@@ -11,6 +11,8 @@ static void run_ops() {
     flip_bits_in_range();
     compute_aabb_overlap_area();
     string_compression_count_pairs();
+    build_heap_bottom_up();
+    convex_hull_twice_area();
 }
 
 int main() {
