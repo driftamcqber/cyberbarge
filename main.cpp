@@ -12,6 +12,8 @@ static void run_ops() {
     string_compression_count_pairs();
     build_heap_bottom_up();
     convex_hull_twice_area();
+    classify_vector_octant();
+    text_contains();
 }
 
 int main() {

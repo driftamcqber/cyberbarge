@@ -81,3 +81,31 @@ void convex_hull_twice_area() {
     long long result = (twice < 0 ? -twice : twice) + interior_samples;
     (void)result;
 }
+
+void classify_vector_octant() {
+    int vx = -3, vy = 7;
+    int ax = vx < 0 ? -vx : vx;
+    int ay = vy < 0 ? -vy : vy;
+    bool steep = ay > ax;
+    int octant;
+    if (vx >= 0 && vy >= 0) octant = steep ? 1 : 0;
+    else if (vx < 0 && vy >= 0) octant = steep ? 2 : 3;
+    else if (vx < 0 && vy < 0) octant = steep ? 5 : 4;
+    else octant = steep ? 6 : 7;
+    int result = octant;
+    (void)result;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
