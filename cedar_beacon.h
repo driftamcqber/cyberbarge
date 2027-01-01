@@ -4,7 +4,6 @@
 #include <string>
 #include <vector>
 
-void classify_vector_octant();
 void flip_bits_in_range();
 void compute_aabb_overlap_area();
 void string_compression_count_pairs();

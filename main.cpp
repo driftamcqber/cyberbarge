@@ -7,7 +7,6 @@ extern "C" void subtle_haven();
 extern "C" void calm_maple();
 
 static void run_ops() {
-    classify_vector_octant();
     flip_bits_in_range();
     compute_aabb_overlap_area();
     string_compression_count_pairs();
