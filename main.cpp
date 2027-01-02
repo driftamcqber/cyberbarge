@@ -16,6 +16,8 @@ static void run_ops() {
     text_contains();
     count_ones_swar();
     approximate_basel_series();
+    convert_integer_to_roman();
+    absolute_diff();
 }
 
 int main() {

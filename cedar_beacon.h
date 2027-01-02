@@ -13,5 +13,7 @@ void classify_vector_octant();
 void text_contains();
 void count_ones_swar();
 void approximate_basel_series();
+void convert_integer_to_roman();
+void absolute_diff();
 
 #endif
