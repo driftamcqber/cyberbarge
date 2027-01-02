@@ -11,5 +11,7 @@ void build_heap_bottom_up();
 void convex_hull_twice_area();
 void classify_vector_octant();
 void text_contains();
+void count_ones_swar();
+void approximate_basel_series();
 
 #endif

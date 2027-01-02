@@ -14,6 +14,8 @@ static void run_ops() {
     convex_hull_twice_area();
     classify_vector_octant();
     text_contains();
+    count_ones_swar();
+    approximate_basel_series();
 }
 
 int main() {
